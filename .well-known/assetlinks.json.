@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ng.com.thedanielsprivateschools.twa",
+      "sha256_cert_fingerprints": [
+        "E8:48:C6:BB:FD:62:AE:B4:69:4D:4E:E1:14:AA:D0:7D:17:A7:2D:F8:B6:CF:20:98:09:0A:7A:8A:15:5D:CD:6D"
+      ]
+    }
+  }
+]
